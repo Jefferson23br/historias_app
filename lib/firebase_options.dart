@@ -87,4 +87,5 @@ class DefaultFirebaseOptions {
     storageBucket: 'projeto-exemplo.firebasestorage.app',
     measurementId: 'G-XXXXXXXXXX',
   );
+
 }
