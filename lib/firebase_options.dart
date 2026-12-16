@@ -64,7 +64,7 @@ class DefaultFirebaseOptions {
     messagingSenderId: '000000000000',
     projectId: 'projeto-exemplo',
     storageBucket: 'projeto-exemplo.firebasestorage.app',
-    iosClientId: '000000000000-6fpjj8ak1c8d0ms4cuh8jep2s0l477v1.apps.googleusercontent.com',
+    iosClientId: '000000000000-exemplo.apps.googleusercontent.com',
     iosBundleId: 'com.example.historiasNova3',
   );
 
@@ -74,7 +74,7 @@ class DefaultFirebaseOptions {
     messagingSenderId: '000000000000',
     projectId: 'projeto-exemplo',
     storageBucket: 'projeto-exemplo.firebasestorage.app',
-    iosClientId: '000000000000-6fpjj8ak1c8d0ms4cuh8jep2s0l477v1.apps.googleusercontent.com',
+    iosClientId: '000000000000-exemplo.apps.googleusercontent.com',
     iosBundleId: 'com.example.historiasNova3',
   );
 
