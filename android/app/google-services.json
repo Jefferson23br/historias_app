@@ -14,7 +14,7 @@
       },
       "oauth_client": [
         {
-          "client_id": "000000000000-3hmb0pns44hhh5q22a1arl6hau8rec1n.apps.googleusercontent.com",
+          "client_id": "000000000000-exemplo.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
@@ -27,11 +27,11 @@
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "000000000000-3hmb0pns44hhh5q22a1arl6hau8rec1n.apps.googleusercontent.com",
+              "client_id": "000000000000-exemplo.apps.googleusercontent.com",
               "client_type": 3
             },
             {
-              "client_id": "000000000000-6fpjj8ak1c8d0ms4cuh8jep2s0l477v1.apps.googleusercontent.com",
+              "client_id": "000000000000-exemplo.apps.googleusercontent.com",
               "client_type": 2,
               "ios_info": {
                 "bundle_id": "com.example.historiasNova3"
